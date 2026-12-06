@@ -5,5 +5,5 @@ A public-health editor is preparing a dashboard about reported COVID-19 deaths i
 # Data and measure:
 - *Source:* World Health Organization, via [Our World in Data](https://ourworldindata.org/covid-deaths) .
 - *Chart used:* [Weekly confirmed COVID-19 deaths per million people](https://ourworldindata.org/grapher/covid?tab=line&time=2022-01-01..2022-12-31&facet=none&country=SDN~EGY~KEN~ZAF&v=1&csvType=filtered&useColumnShortNames=false&metric=deaths&interval=weekly&relative=relative) .
-- *Original extract (unchanged):* [`original_data/`](original_data/) .
+- *Original extract (unchanged):* [`original_data/`](original) .
 - *Workbook:* [`Covid_Deaths_2022.xlsx`](Covid_Deaths_2022.xlsx) .
