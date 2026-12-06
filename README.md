@@ -15,4 +15,21 @@ Decision |	Reason
 1- Use only Friday \	Each daily row already holds the total of the previous 7 days.
 2- Zero weeks kept \	From the data, we cannot know if there are zero deaths reported or no report submitted.
 3- Sudan spike counted	\ There is one unusual week, more than half of Sudan's total was reported in it, likely a late batch.
+# Key findings:
+- The early 2022 wave dominates the year in all four countries, reported deaths occurred in January–March (Egypt 85.7%, Kenya 86.9%, South Africa 77.1%, Sudan 94.4%).
+
+- South Africa reported by far the highest death rate.
+
+| Country | Deaths per million, 2022 | Zero weeks (of 52) |
+|---|---|---|
+| South Africa | 184.47 | 3 |
+| Sudan | 33.55 | 13 |
+| Egypt | 27.30 | 10 |
+| Kenya | 5.75 | 27 |
+
+- Sudan's total depends on one unusual week.
+In the week ending 4 March 2022, Sudan reported **19.42** deaths per million, far above any other week of its year. This single week is **58%** of Sudan's 2022 total (19.42 ÷ 33.55). It looks like a late batch of reports rather than a real wave. Without it, Sudan's total would be 14.13 (33.55 − 19.42), *below* Egypt's 27.30, so the ranking of Sudan and Egypt depends on this one week, especially if it's delayed form 2021.
+
+- Gaps are common, especially in Kenya.
+Kenya reported zero deaths in **27 of 52 weeks**, so its low total may partly reflect missing reports rather than fewer deaths.
 
