@@ -41,3 +41,5 @@ Kenya reported zero deaths in **27 of 52 weeks**, so its low total may partly re
 *Avoid:*
 - Ranking countries as "most" or "least" affected.
 
+# Limitation:
+These are *confirmed* deaths only. WHO and Our World in Data note that true COVID-19 deaths are likely higher because of limited testing, weak death registration and differences in how countries count deaths. This gap differs between countries, so differences between Sudan, Egypt, Kenya and South Africa may partly reflect reporting capacity rather than the real impact of the pandemic, and a low number should not be read as a mild epidemic.
