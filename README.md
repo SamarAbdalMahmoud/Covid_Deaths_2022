@@ -39,7 +39,7 @@ Kenya reported zero deaths in **27 of 52 weeks**, so its low total may partly re
 # The Recommendations:
 *Publish:*
 - *The weekly trend chart*, comparing when deaths occurred. The early-2022 peak is consistent across all four countries and is the most reliable comparison.
-- The 2022 totals per million with notes, not just as a ranking.
+- The 2022 totals per million with notes, not as a ranking.
 
 *Avoid:*
 - Ranking countries as "most" or "least" affected.
