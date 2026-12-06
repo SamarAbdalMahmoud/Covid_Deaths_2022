@@ -10,3 +10,9 @@ A public-health editor is preparing a dashboard about reported COVID-19 deaths i
 # Why this measure:
 - *Per million people:* the four countries have very different population sizes, so raw counts would make larger countries look worse simply because they are larger.
 - *Weekly:* daily figures show deaths on the day they were reported, not the day they occurred. Weekly totals smooth out reporting delays, and WHO collects these data weekly.
+# Data preparation:
+Decision |	Reason
+1- Use only Friday \	Each daily row already holds the total of the previous 7 days.
+2- Zero weeks kept \	From the data, we cannot know if there are zero deaths reported or no report submitted.
+3- Sudan spike counted	\ There is one unusual week, more than half of Sudan's total was reported in it, likely a late batch.
+
